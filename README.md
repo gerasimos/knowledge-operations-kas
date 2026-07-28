@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20083455-blue.svg)](https://doi.org/10.5281/zenodo.20083455)
-[![Version](https://img.shields.io/badge/version-v0.2.0-green.svg)](https://github.com/gerasimos/knowledge-operations-kas/releases/tag/v0.2.0)
+[![Version](https://img.shields.io/badge/version-v0.2.1-green.svg)](https://github.com/gerasimos/knowledge-operations-kas/releases/tag/v0.2.1)
 
 ## TL;DR
 

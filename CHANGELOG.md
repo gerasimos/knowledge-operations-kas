@@ -13,10 +13,13 @@ Each release is archived to Zenodo with its own version-DOI; the concept-DOI [10
 
 ---
 
-## [Unreleased] — 2026-06-17
+## [v0.2.1] — 2026-07-15
+
+Patch: a one-cell correction and the previously-unreleased metadata fixes.
 
 ### Fixed
 
+- **Appendix C.1 erratum.** The K0/K1 split was stated as "by governance presence," contradicting §5.2's operation-level definition (K0/K1 split by whether retrieval is scoped to a typed predicate; governance is orthogonal). Corrected to match the body — the OASF mapping row now reads "splits K0 vs K1 by whether retrieval is scoped to a typed predicate, not by governance presence."
 - Citation metadata now cites the concept DOI `10.5281/zenodo.20083455` (all-versions; resolves to the latest) across the banner, `CITATION.cff`, and this changelog. The v0.1.0 deposit's version-DOI `10.5281/zenodo.20083456` is retained only where that specific release is referenced.
 - Stripped build/template and figure-construction comments from the published `index.html` (they exposed the pandoc pipeline and SVG internals in page source).
 
