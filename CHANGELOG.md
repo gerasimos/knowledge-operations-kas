@@ -13,6 +13,37 @@ Each release is archived to Zenodo with its own version-DOI; the concept-DOI [10
 
 ---
 
+## [v0.2.2] — 2026-12-28
+
+Patch: corrections and refreshed standards references. No capability class, governance bundle, or dimension is added or removed. Two corrections change what a buyer would ask for; they are listed first.
+
+### Changed
+
+- **K1 governance floor (§9.1, Figure 9).** Was G2 for all scoped retrieval. Now G0 over public data and G2 where permissions are among the predicates, with G1 still the floor for any private data. The §8.2 access-control test for K1 applies in the same case.
+- **K4 evaluation artifact (§8.2).** Answers must match a verified expected result as well as reproduce across runs.
+
+### Fixed
+
+- **Refund example (§11.3, §13.1, Figure 11c).** Its governance target now names the audit log and approval gate that the example asks for, instead of treating them as part of G3.
+- **Membership test (Appendix A.3).** Governance and Evaluation meet four of the five conditions, not all five; they sit at layer 4.
+- **GAIA (§8.2).** It grades the final answer, not the tool sequence.
+- **Two footnotes (§8, §9)** pointed to §4.2; they now point to Appendix A.4 and B.3.
+- **Counts (§2, §3.4, Figure 3).** Eight dimensions and seven operations, used consistently.
+- **Radar figures (1, 2, 11a–11e, 14).** Every point sits on a ring, or at the centre where the operation is not needed; labels no longer overlap the charts. The profiles remain illustrative.
+- **Figure 1 labels on the web page.** They no longer pick up Figure 7's capitals and text size.
+- **Dropped placeholder (§8.1, §12.3).** "Not valid as of [date]" now shows its date placeholder; it was missing from the web page and the PDF.
+- **PDF tables (§13, §13.1).** Column widths fit the content.
+- **Wording that implied a ladder (§7, Figures 8 and 9).**
+
+### Updated
+
+- **Gartner forecast (§1)** is worded as a past forecast.
+- **MCP and A2A (§3.4, Appendix C figure).** Cited to their current specifications; MCP spans layers 2–3; a caveat notes what an A2A skill description leaves unstated.
+- **OASF mapping (Appendix C.1)** re-verified against v1.2.0, whose taxonomy was renumbered.
+- **OKF (§3.4, Appendix C.2)** updated from v0.1 to v0.3.
+
+---
+
 ## [v0.2.1] — 2026-07-15
 
 Patch: a one-cell correction and the previously-unreleased metadata fixes.
