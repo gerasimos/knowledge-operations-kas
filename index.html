@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Knowledge Operations: A Capability Model for AI Systems</title>
     <meta name="author" content="Gerasimos Xydas">
-      <meta name="date" content="2026-07-15">
+      <meta name="date" content="2026-12-28">
       <link rel="stylesheet" href="assets/whitepaper.css">
   </head>
 <body>
@@ -238,7 +238,7 @@
     <p><strong>Gerasimos Xydas</strong><a href="#fn1"
     class="footnote-ref" id="fnref1"
     role="doc-noteref"><sup>1</sup></a></p>
-    <p><em>Version 0.2.1 · 2026-07-15 · DOI <a
+    <p><em>Version 0.2.2 · 2026-12-28 · DOI <a
     href="https://doi.org/10.5281/zenodo.20083455">10.5281/zenodo.20083455</a>
     · <a
     href="https://github.com/gerasimos/knowledge-operations-kas/blob/main/CHANGELOG.md">Changelog</a></em></p>
@@ -284,27 +284,27 @@
           <line class="axis-line" x1="0" y1="0" x2="106" y2="-106"/>
 
           <polygon class="profile-a"
-            points="0,-135 90.2,-90.2 112.5,0 15.9,15.9 0,15 -53,53 -127.5,0 -74.2,-74.2"/>
+            points="0,-150 79.5,-79.5 112.5,0 26.5,26.5 0,0 -53,53 -112.5,0 -79.5,-79.5"/>
           
-          <circle class="profile-dot-a" cx="0" cy="-135" r="3.5"/>
-          <circle class="profile-dot-a" cx="90.2" cy="-90.2" r="3.5"/>
+          <circle class="profile-dot-a" cx="0" cy="-150" r="3.5"/>
+          <circle class="profile-dot-a" cx="79.5" cy="-79.5" r="3.5"/>
           <circle class="profile-dot-a" cx="112.5" cy="0" r="3.5"/>
-          <circle class="profile-dot-a" cx="15.9" cy="15.9" r="3.5"/>
-          <circle class="profile-dot-a" cx="0" cy="15" r="3.5"/>
+          <circle class="profile-dot-a" cx="26.5" cy="26.5" r="3.5"/>
+          <circle class="profile-dot-a" cx="0" cy="0" r="3.5"/>
           <circle class="profile-dot-a" cx="-53" cy="53" r="3.5"/>
-          <circle class="profile-dot-a" cx="-127.5" cy="0" r="3.5"/>
-          <circle class="profile-dot-a" cx="-74.2" cy="-74.2" r="3.5"/>
+          <circle class="profile-dot-a" cx="-112.5" cy="0" r="5.5"/> 
+          <circle class="profile-dot-a" cx="-79.5" cy="-79.5" r="3.5"/>
 
           <polygon class="profile-b"
-            points="0,-97.5 47.7,-47.7 45,0 95.5,95.5 0,30 -90.2,90.2 -105,0 -58.3,-58.3"/>
-          <circle class="profile-dot-b" cx="0" cy="-97.5" r="3.5"/>
-          <circle class="profile-dot-b" cx="47.7" cy="-47.7" r="3.5"/>
-          <circle class="profile-dot-b" cx="45" cy="0" r="3.5"/>
-          <circle class="profile-dot-b" cx="95.5" cy="95.5" r="3.5"/>
-          <circle class="profile-dot-b" cx="0" cy="30" r="3.5"/>
-          <circle class="profile-dot-b" cx="-90.2" cy="90.2" r="3.5"/>
-          <circle class="profile-dot-b" cx="-105" cy="0" r="3.5"/>
-          <circle class="profile-dot-b" cx="-58.3" cy="-58.3" r="3.5"/>
+            points="0,-112.5 53,-53 37.5,0 106,106 0,37.5 -79.5,79.5 -112.5,0 -53,-53"/>
+          <circle class="profile-dot-b" cx="0" cy="-112.5" r="3.5"/>
+          <circle class="profile-dot-b" cx="53" cy="-53" r="3.5"/>
+          <circle class="profile-dot-b" cx="37.5" cy="0" r="3.5"/>
+          <circle class="profile-dot-b" cx="106" cy="106" r="3.5"/>
+          <circle class="profile-dot-b" cx="0" cy="37.5" r="3.5"/>
+          <circle class="profile-dot-b" cx="-79.5" cy="79.5" r="3.5"/>
+          <circle class="profile-dot-b" cx="-112.5" cy="0" r="3.5"/>
+          <circle class="profile-dot-b" cx="-53" cy="-53" r="3.5"/>
         </g>
 
         <text class="axis-label" x="300" y="68" text-anchor="middle">Retrieval</text>
@@ -384,17 +384,17 @@
     execution.</p>
     <p>This paper sits within a broader shift: enterprise software is
     increasingly being designed for AI agents as first-class consumers,
-    not only for human users. Gartner forecasts that up to 40 percent of
-    enterprise applications will feature task-specific AI agents by the
-    end of 2026, up from less than 5 percent in 2025 [1]. Some
-    practitioners describe the consumer-facing side of this shift as
-    <em>Agent Experience</em> (AX): the experience an agent has when it
-    attempts to understand a task, access the right context, act within
-    policy, and produce traceable outcomes inside a system built for it.
-    AX is the consumer-facing complement to the system-side framework
-    this paper proposes — the two are complements, not alternatives.
-    <a href="#34-kas-as-agent-native-architecture">§3.4</a> returns to the architectural implications (and to what AX is
-    and is not as a discipline).</p>
+    not only for human users. In August 2025 Gartner forecast that up to
+    40 percent of enterprise applications would feature task-specific AI
+    agents by the end of 2026, up from less than 5 percent in 2025 [1].
+    Some practitioners describe the consumer-facing side of this shift
+    as <em>Agent Experience</em> (AX): the experience an agent has when
+    it attempts to understand a task, access the right context, act
+    within policy, and produce traceable outcomes inside a system built
+    for it. AX is the consumer-facing complement to the system-side
+    framework this paper proposes — the two are complements, not
+    alternatives. <a href="#34-kas-as-agent-native-architecture">§3.4</a> returns to the architectural implications (and to
+    what AX is and is not as a discipline).</p>
     <section id="11-reasoning-operations-and-control-operations"
     class="level3">
     <h3>1.1 Reasoning operations and control operations</h3>
@@ -511,42 +511,42 @@
         <rect class="panel-bg" x="360" y="20" width="260" height="320" rx="3"/>
         <text class="panel-title" x="380" y="48">Capability profile (proposed)</text>
 
-        <g transform="translate(490 195)">
+        <g transform="translate(495 195)">
           
-          <polygon class="grid-line2" points="25,0 17.7,17.7 0,25 -17.7,17.7 -25,0 -17.7,-17.7 0,-25 17.7,-17.7"/>
-          <polygon class="grid-line2" points="50,0 35.4,35.4 0,50 -35.4,35.4 -50,0 -35.4,-35.4 0,-50 35.4,-35.4"/>
-          <polygon class="grid-line2" points="75,0 53,53 0,75 -53,53 -75,0 -53,-53 0,-75 53,-53"/>
-          <polygon class="grid-line2" points="100,0 70.7,70.7 0,100 -70.7,70.7 -100,0 -70.7,-70.7 0,-100 70.7,-70.7"/>
+          <polygon class="grid-line2" points="17,0 12,12 0,17 -12,12 -17,0 -12,-12 0,-17 12,-12"/>
+          <polygon class="grid-line2" points="34,0 24.1,24.1 0,34 -24.1,24.1 -34,0 -24.1,-24.1 0,-34 24.1,-24.1"/>
+          <polygon class="grid-line2" points="51,0 36,36 0,51 -36,36 -51,0 -36,-36 0,-51 36,-36"/>
+          <polygon class="grid-line2" points="68,0 48.1,48.1 0,68 -48.1,48.1 -68,0 -48.1,-48.1 0,-68 48.1,-48.1"/>
 
-          <line class="axis-line2" x1="0" y1="0" x2="100" y2="0"/>
-          <line class="axis-line2" x1="0" y1="0" x2="70.7" y2="70.7"/>
-          <line class="axis-line2" x1="0" y1="0" x2="0" y2="100"/>
-          <line class="axis-line2" x1="0" y1="0" x2="-70.7" y2="70.7"/>
-          <line class="axis-line2" x1="0" y1="0" x2="-100" y2="0"/>
-          <line class="axis-line2" x1="0" y1="0" x2="-70.7" y2="-70.7"/>
-          <line class="axis-line2" x1="0" y1="0" x2="0" y2="-100"/>
-          <line class="axis-line2" x1="0" y1="0" x2="70.7" y2="-70.7"/>
+          <line class="axis-line2" x1="0" y1="0" x2="68" y2="0"/>
+          <line class="axis-line2" x1="0" y1="0" x2="48.1" y2="48.1"/>
+          <line class="axis-line2" x1="0" y1="0" x2="0" y2="68"/>
+          <line class="axis-line2" x1="0" y1="0" x2="-48.1" y2="48.1"/>
+          <line class="axis-line2" x1="0" y1="0" x2="-68" y2="0"/>
+          <line class="axis-line2" x1="0" y1="0" x2="-48.1" y2="-48.1"/>
+          <line class="axis-line2" x1="0" y1="0" x2="0" y2="-68"/>
+          <line class="axis-line2" x1="0" y1="0" x2="48.1" y2="-48.1"/>
 
           <polygon class="profile-shape"
-            points="0,-90 60.1,-60.1 75,0 10.6,10.6 0,10 -35.4,35.4 -85,0 -49.5,-49.5"/>
-          <circle class="profile-dot" cx="0" cy="-90" r="2.5"/>
-          <circle class="profile-dot" cx="60.1" cy="-60.1" r="2.5"/>
-          <circle class="profile-dot" cx="75" cy="0" r="2.5"/>
-          <circle class="profile-dot" cx="10.6" cy="10.6" r="2.5"/>
-          <circle class="profile-dot" cx="0" cy="10" r="2.5"/>
-          <circle class="profile-dot" cx="-35.4" cy="35.4" r="2.5"/>
-          <circle class="profile-dot" cx="-85" cy="0" r="2.5"/>
-          <circle class="profile-dot" cx="-49.5" cy="-49.5" r="2.5"/>
+            points="0,-68 36,-36 51,0 12,12 0,0 -24.1,24.1 -51,0 -36,-36"/>
+          <circle class="profile-dot" cx="0" cy="-68" r="2.5"/>
+          <circle class="profile-dot" cx="36" cy="-36" r="2.5"/>
+          <circle class="profile-dot" cx="51" cy="0" r="2.5"/>
+          <circle class="profile-dot" cx="12" cy="12" r="2.5"/>
+          <circle class="profile-dot" cx="0" cy="0" r="2.5"/>
+          <circle class="profile-dot" cx="-24.1" cy="24.1" r="2.5"/>
+          <circle class="profile-dot" cx="-51" cy="0" r="2.5"/>
+          <circle class="profile-dot" cx="-36" cy="-36" r="2.5"/>
         </g>
 
-        <text class="axis-label2" x="490" y="86" text-anchor="middle">Retrieval</text>
-        <text class="axis-label2" x="571" y="125" text-anchor="middle">Context</text>
-        <text class="axis-label2" x="599" y="200" text-anchor="middle">Synthesis</text>
-        <text class="axis-label2" x="571" y="271" text-anchor="middle">Computation</text>
-        <text class="axis-label2" x="490" y="312" text-anchor="middle">Relational</text>
-        <text class="axis-label2" x="409" y="271" text-anchor="middle">Orchestration</text>
-        <text class="axis-label2" x="378" y="200" text-anchor="middle">Governance</text>
-        <text class="axis-label2" x="409" y="125" text-anchor="middle">Evaluation</text>
+        <text class="axis-label2" x="495" y="119" text-anchor="middle">Retrieval</text>
+        <text class="axis-label2" x="547" y="143" text-anchor="start">Context</text>
+        <text class="axis-label2" x="568" y="198.5" text-anchor="start">Synthesis</text>
+        <text class="axis-label2" x="547" y="254" text-anchor="start">Computation</text>
+        <text class="axis-label2" x="495" y="278" text-anchor="middle">Relational</text>
+        <text class="axis-label2" x="443" y="254" text-anchor="end">Orchestration</text>
+        <text class="axis-label2" x="422" y="198.5" text-anchor="end">Governance</text>
+        <text class="axis-label2" x="443" y="143" text-anchor="end">Evaluation</text>
 
         <text class="ladder-caption" x="490" y="334" text-anchor="middle">knowledge operations the workload demands</text>
 
@@ -605,7 +605,7 @@
     actually demands.</p>
     <p>For many workloads, a well-governed system that performs only K1
     retrieval and K3 synthesis is a better fit than a fragile K6
-    workflow that attempts all eight operations badly. The first is
+    workflow that attempts all seven operations badly. The first is
     narrowly capable but well-fitted; the second is broadly capable but
     poorly fitted.</p>
     </section>
@@ -845,14 +845,14 @@
         <line class="ax-arrow-line" x1="540" y1="284" x2="450" y2="312" marker-end="url(#ax-arrow)"/>
 
         <rect class="ax-kas" x="200" y="316" width="320" height="36" rx="4"/>
-        <text class="ax-kas-text" x="360" y="339" text-anchor="middle">KAS · eight knowledge operations</text>
+        <text class="ax-kas-text" x="360" y="339" text-anchor="middle">KAS · eight capability dimensions</text>
 
         <text class="ax-bridge" x="360" y="298" text-anchor="middle">same KAS · two surfaces</text>
       </svg>
     <figcaption aria-hidden="true"><strong>Figure 3.</strong> The same KAS exposes two surfaces. UX
     is a screen for a human to read; AX is a typed contract for an agent
-    to reason on. Both are grounded in the same eight knowledge
-    operations — but the agent surface is where the framework's design
+    to reason on. Both are grounded in the same eight capability
+    dimensions — but the agent surface is where the framework's design
     choices land most directly.</figcaption>
     </figure>
     <p>The operation-over-format reframing aligns naturally with the
@@ -865,14 +865,13 @@
     operations.</p>
     <p>The eight capability dimensions correspond, in practice, to the
     operation and control-plane needs that arise when agents consume
-    enterprise knowledge systems: retrieval, scoping, interpretation,
-    synthesis, computation, traversal, orchestration, governance, and
-    evaluation. Retrieval, scoping, interpretation, synthesis,
-    computation, traversal, and orchestration are agent-facing
-    primitives, not user-facing features. Governance and evaluation are
-    not primitives an agent invokes directly. They are cross-cutting
-    requirements the <em>system</em> must enforce so that an agent can
-    act responsibly on its outputs.</p>
+    enterprise knowledge systems: retrieval control (retrieving and
+    scoping), interpretation, synthesis, computation, traversal,
+    orchestration, governance, and evaluation. The first six are
+    agent-facing primitives, not user-facing features. Governance and
+    evaluation are not primitives an agent invokes directly. They are
+    cross-cutting requirements the <em>system</em> must enforce so that
+    an agent can act responsibly on its outputs.</p>
     <p>This connects KAS to the broader <strong>Agent Experience
     (AX)</strong> framing: software designed primarily for agent
     consumption instead of human UI. AX is not yet a settled industry
@@ -889,13 +888,20 @@
     vendors, the integration surface is a separate framework. Three open
     standards are converging on this layer. <strong>MCP</strong> [12]
     (Model Context Protocol, Anthropic, 2024) connects LLM applications
-    to external data sources and tools. <strong>A2A</strong> [13][14]
+    to external data sources and tools. An MCP server that only wraps a
+    source is an access pattern (layer 2 of <a href="#61-five-orthogonal-layers">§6.1</a>); one whose tool
+    returns a computed total or a reconciled answer is exposing a
+    knowledge operation (layer 3), and the protocol does not say which
+    of the two a caller is getting. <strong>A2A</strong> [13][14]
     (Agent2Agent Protocol, Google 2025, donated to the Linux Foundation
     in 2025) handles communication and interoperability between opaque
-    agentic applications. <strong>AGNTCY</strong> [15][16] (Linux
+    agentic applications. Its agent card describes a skill in prose,
+    tags, example prompts, and media types, so two compliant agents can
+    complete a task exchange and still disagree about what the skill was
+    supposed to guarantee. <strong>AGNTCY</strong> [15][16] (Linux
     Foundation, 2025) covers discovery, identity, messaging, and the
     OASF schema [17]. These three standardize the integration surface. A
-    fourth, the <strong>Open Knowledge Format</strong> (OKF v0.1, Google
+    fourth, the <strong>Open Knowledge Format</strong> (OKF v0.3, Google
     Cloud, 2026 [32]), standardizes a different layer — the substrate
     (layer 1): a portable markdown-plus-frontmatter encoding for the
     curated knowledge a system reasons over. It is an early
@@ -1869,13 +1875,13 @@
             .badge-shared { fill: #e6e3dc; stroke: #8a8a8a; stroke-width: 1.25; }
             .badge-text { font: 600 13px -apple-system, "Segoe UI", sans-serif; fill: #1a1a1a; }
             .layer-divider { stroke: #8b5a2b; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
-            .legend-text { font: 15px -apple-system, "Segoe UI", sans-serif; fill: #1a1a1a; }
-            .axis-label { font: 600 14px -apple-system, "Segoe UI", sans-serif; fill: #555; text-transform: uppercase; letter-spacing: 0.08em; }
+            .layer-legend-text { font: 15px -apple-system, "Segoe UI", sans-serif; fill: #1a1a1a; }
+            .layer-axis-label { font: 600 14px -apple-system, "Segoe UI", sans-serif; fill: #555; text-transform: uppercase; letter-spacing: 0.08em; }
             .divider-text { font: italic 13px -apple-system, "Segoe UI", sans-serif; fill: #8b5a2b; }
           </style>
         </defs>
 
-        <text class="axis-label" x="550" y="34" text-anchor="middle">Five orthogonal layers · same substrate · different profiles</text>
+        <text class="layer-axis-label" x="550" y="34" text-anchor="middle">Five orthogonal layers · same substrate · different profiles</text>
 
         <g>
           <rect class="layer-bg-divergent" x="30" y="56" width="1040" height="84"/>
@@ -1944,15 +1950,15 @@
 
         <g transform="translate(110 562)">
           <rect class="badge-a" x="0" y="0" width="24" height="18" rx="2"/>
-          <text class="legend-text" x="34" y="14">Workload A · human analyst search · K1 + K3 · G3</text>
+          <text class="layer-legend-text" x="34" y="14">Workload A · human analyst search · K1 + K3 · G3</text>
         </g>
         <g transform="translate(110 594)">
           <rect class="badge-b" x="0" y="0" width="24" height="18" rx="2"/>
-          <text class="legend-text" x="34" y="14">Workload B · agent investigation · K1 + K3 + K5 + K6 · G4</text>
+          <text class="layer-legend-text" x="34" y="14">Workload B · agent investigation · K1 + K3 + K5 + K6 · G4</text>
         </g>
         <g transform="translate(110 626)">
           <rect class="badge-shared" x="0" y="0" width="24" height="18" rx="2"/>
-          <text class="legend-text" x="34" y="14">Shared substrate · layers 1–2 unchanged across both workloads</text>
+          <text class="layer-legend-text" x="34" y="14">Shared substrate · layers 1–2 unchanged across both workloads</text>
         </g>
       </svg>
     <figcaption aria-hidden="true"><strong>Figure 7.</strong> Five orthogonal layers of a KAS
@@ -2058,18 +2064,16 @@
           <text class="q-tag" x="560" y="388" text-anchor="end">— K6 + G5 —</text>
         </g>
 
-        <text class="q-axis-label" x="320" y="438" text-anchor="middle" style="text-transform: none; letter-spacing: 0; font-style: italic; font-weight: normal;">Mature agentic systems usually consume Evidence + Data + State; Context is a starting point.</text>
+        <text class="q-axis-label" x="320" y="438" text-anchor="middle" style="text-transform: none; letter-spacing: 0; font-style: italic; font-weight: normal;">The modes are not stages: a workload may need any subset of them.</text>
       </svg>
     <figcaption aria-hidden="true"><strong>Figure 8.</strong> Four ways a system can treat
-    knowledge. Context-only is the floor; more capable agentic systems
-    graduate into Evidence (justifying claims), Data (computing exact
-    answers), and State (taking action). Each mode demands different
-    knowledge operations and different governance
-    prerequisites.</figcaption>
+    knowledge: as Context (conditioning the model), Evidence (justifying
+    claims), Data (computing exact answers), or State (taking action). A
+    workload may need any subset. Each mode demands different knowledge
+    operations and different governance prerequisites.</figcaption>
     </figure>
-    <p>A key distinction between less capable and more capable systems
-    is whether retrieved information is treated as context, evidence,
-    data, or state.</p>
+    <p>Systems that retrieve the same information can still treat it
+    differently: as context, evidence, data, or state.</p>
     <table>
     <thead>
     <tr>
@@ -2293,7 +2297,7 @@
     <tr>
     <td>Any class with temporal modifier</td>
     <td>Should expose validity windows, reject or warn on as-of queries
-    outside indexed range with "not valid as of <date>", and surface
+    outside indexed range with "not valid as of [date]", and surface
     version drift when the source has been amended.</td>
     </tr>
     </tbody>
@@ -2324,10 +2328,11 @@
     </tr>
     <tr>
     <td>K1</td>
-    <td>ACL adversarial test set (queries that should return zero
-    results when the requesting role lacks access); negative-filter
-    coverage set (queries scoped to a tenant/region/time window with
-    verified false positives held to zero)</td>
+    <td>ACL adversarial test set, wherever permissions are among the
+    predicates (queries that should return zero results when the
+    requesting role lacks access); negative-filter coverage set (queries
+    scoped to a tenant/region/time window with verified false positives
+    held to zero)</td>
     </tr>
     <tr>
     <td>K2</td>
@@ -2348,8 +2353,9 @@
     </tr>
     <tr>
     <td>K4</td>
-    <td>Executable-query gold set with answers reproducible across runs;
-    schema-ambiguity test set (column-grounding edge cases);
+    <td>Executable-query gold set whose answers match a verified
+    expected result and reproduce across runs (a wrong query reproduces
+    perfectly); schema-ambiguity test set (column-grounding edge cases);
     <code>as_of</code> reproducibility tests against historical
     snapshots; coverage-completeness tests (queries whose true
     <code>COUNT</code> over the predicate exceeds the result cutoff,
@@ -2396,8 +2402,9 @@
     but the test data must be drawn from the buyer's corpus to detect
     workload-specific failures the public benchmarks miss. A high score
     on a public benchmark is necessary, not sufficient. GAIA in
-    particular scores K6 tool-use against known task sequences — a floor
-    worth clearing, but a pipeline clears it too, which is why the
+    particular grades only the final answer to each task, not the route
+    taken to it — a floor worth clearing, but a fixed pipeline that
+    lands on the right answer clears it too, which is why the
     counterfactual and recovery probes have to sit alongside it
     (Appendix A.2).</p>
     <hr />
@@ -2480,7 +2487,7 @@
     <figure id="fig-09">
     <svg viewBox="0 0 940 560" role="img" xmlns="http://www.w3.org/2000/svg">
         <title>Minimum governance bundle required at each capability class</title>
-        <desc>A matrix showing the minimum governance bundle for each K-class, with floor cells filled in accent color and adequate-but-not-required cells lightly tinted.</desc>
+        <desc>A matrix showing the minimum governance bundle for each K-class, with floor cells filled in accent color and cells beyond the floor lightly tinted.</desc>
 
         <defs>
           <style>
@@ -2529,10 +2536,14 @@
 
         <g>
           <text class="matrix-row-label" x="270" y="172" text-anchor="end">K1 Scoped Retrieval</text>
-          <rect class="matrix-cell-below" x="280" y="144" width="100" height="48"/>
-          <rect class="matrix-cell-below" x="380" y="144" width="100" height="48"/>
+          <text class="matrix-row-sub" x="270" y="186" text-anchor="end">(data-sensitive)</text>
+          <rect class="matrix-cell-floor" x="280" y="144" width="100" height="48"/>
+          <text class="matrix-floor-text" x="330" y="172" text-anchor="middle">G0</text>
+          <text class="matrix-floor-text" x="330" y="186" text-anchor="middle" font-size="11">public</text>
+          <rect class="matrix-cell-above" x="380" y="144" width="100" height="48"/>
           <rect class="matrix-cell-floor" x="480" y="144" width="100" height="48"/>
-          <text class="matrix-floor-text" x="530" y="173" text-anchor="middle">G2</text>
+          <text class="matrix-floor-text" x="530" y="172" text-anchor="middle">G2</text>
+          <text class="matrix-floor-text" x="530" y="186" text-anchor="middle" font-size="11">permissioned</text>
           <rect class="matrix-cell-above" x="580" y="144" width="100" height="48"/>
           <rect class="matrix-cell-above" x="680" y="144" width="100" height="48"/>
           <rect class="matrix-cell-above" x="780" y="144" width="100" height="48"/>
@@ -2601,7 +2612,7 @@
           <rect class="matrix-cell-floor" x="0" y="0" width="22" height="14"/>
           <text class="matrix-legend-text" x="30" y="12">Floor (minimum required)</text>
           <rect class="matrix-cell-above" x="200" y="0" width="22" height="14"/>
-          <text class="matrix-legend-text" x="230" y="12">Above floor (adequate)</text>
+          <text class="matrix-legend-text" x="230" y="12">Beyond the floor</text>
           <rect class="matrix-cell-below" x="480" y="0" width="22" height="14"/>
           <text class="matrix-legend-text" x="530" y="12">Below floor (unsafe)</text>
         </g>
@@ -2611,10 +2622,12 @@
       </svg>
     <figcaption aria-hidden="true"><strong>Figure 9.</strong> Minimum governance bundle required at
     each capability class. The accent-filled cell on each row marks the
-    floor; cells to the right are adequate-but-unnecessary; cells to the
-    left are below the prerequisite (unsafe). The K6 row splits because
-    its floor depends on whether tools are bounded (G3) or consequential
-    (G5).</figcaption>
+    floor; cells to the left are below the prerequisite (unsafe). Cells
+    to the right go beyond the floor, but because the bundles are
+    independent (<a href="#9-trust-and-governance">§9</a>) a higher label does not vouch for the controls the
+    floor names. Two rows split: K1 by whether the data is public (G0)
+    or permission-scoped (G2), K6 by whether tools are bounded (G3) or
+    consequential (G5).</figcaption>
     </figure>
     <p>Not every capability class requires full governance, but certain
     classes make specific governance capabilities non-negotiable. The
@@ -2651,9 +2664,13 @@
     </tr>
     <tr>
     <td>K1 Scoped Retrieval</td>
-    <td>G2</td>
-    <td>Permission-aware retrieval without enforced access controls
-    defeats the purpose</td>
+    <td>G0 (public data) / G2 (permission-scoped data)</td>
+    <td>Scoping a public manual by product version or region needs no
+    access control. Once a permission is one of the predicates, G2 is
+    the floor: permission-aware retrieval without enforced access
+    controls defeats the purpose. As with K2, data sensitivity sets the
+    requirement, not the operation; private data with no per-user
+    restrictions falls under the G1 rule above</td>
     </tr>
     <tr>
     <td>K2 Contextual Understanding</td>
@@ -2988,24 +3005,24 @@
           <line class="mini-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="mini-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="mini-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="mini-profile" points="0,-56 22.6,-22.6 16,0 53.7,53.7 0,8 -17,17 -52,0 -28.3,-28.3"/>
-          <circle class="mini-dot" cx="0" cy="-56" r="2"/>
-          <circle class="mini-dot" cx="22.6" cy="-22.6" r="2"/>
-          <circle class="mini-dot" cx="16" cy="0" r="2"/>
-          <circle class="mini-dot" cx="53.7" cy="53.7" r="2"/>
-          <circle class="mini-dot" cx="0" cy="8" r="2"/>
-          <circle class="mini-dot" cx="-17" cy="17" r="2"/>
-          <circle class="mini-dot" cx="-52" cy="0" r="2"/>
+          <polygon class="mini-profile" points="0,-60 28.3,-28.3 20,0 56.6,56.6 0,0 -14.1,14.1 -40,0 -28.3,-28.3"/>
+          <circle class="mini-dot" cx="0" cy="-60" r="2"/>
+          <circle class="mini-dot" cx="28.3" cy="-28.3" r="2"/>
+          <circle class="mini-dot" cx="20" cy="0" r="2"/>
+          <circle class="mini-dot" cx="56.6" cy="56.6" r="2"/>
+          <circle class="mini-dot" cx="0" cy="0" r="2"/>
+          <circle class="mini-dot" cx="-14.1" cy="14.1" r="2"/>
+          <circle class="mini-dot" cx="-40" cy="0" r="2"/>
           <circle class="mini-dot" cx="-28.3" cy="-28.3" r="2"/>
         </g>
         <text class="mini-axis-label" x="170" y="58" text-anchor="middle">Retrieval</text>
-        <text class="mini-axis-label" x="240" y="91" text-anchor="middle">Context</text>
-        <text class="mini-axis-label" x="262" y="148" text-anchor="middle">Synthesis</text>
-        <text class="mini-axis-label" x="240" y="207" text-anchor="middle">Comp.</text>
+        <text class="mini-axis-label" x="231" y="85" text-anchor="start">Context</text>
+        <text class="mini-axis-label" x="256" y="148" text-anchor="start">Synthesis</text>
+        <text class="mini-axis-label" x="231" y="211" text-anchor="start">Comp.</text>
         <text class="mini-axis-label" x="170" y="240" text-anchor="middle">Relational</text>
-        <text class="mini-axis-label" x="100" y="207" text-anchor="middle">Orch.</text>
-        <text class="mini-axis-label" x="78" y="148" text-anchor="middle">Gov.</text>
-        <text class="mini-axis-label" x="100" y="91" text-anchor="middle">Eval.</text>
+        <text class="mini-axis-label" x="109" y="211" text-anchor="end">Orch.</text>
+        <text class="mini-axis-label" x="84" y="148" text-anchor="end">Gov.</text>
+        <text class="mini-axis-label" x="109" y="85" text-anchor="end">Eval.</text>
         <text class="workload-name" x="170" y="262" text-anchor="middle">Portfolio analytics assistant</text>
         <text class="workload-detail" x="170" y="276" text-anchor="middle">K1 + K4 dominant · G3</text>
 
@@ -3022,24 +3039,24 @@
           <line class="mini-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="mini-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="mini-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="mini-profile" points="0,-64 33.9,-33.9 68,0 17,17 0,68 -48.1,48.1 -76,0 -39.6,-39.6"/>
-          <circle class="mini-dot" cx="0" cy="-64" r="2"/>
-          <circle class="mini-dot" cx="33.9" cy="-33.9" r="2"/>
-          <circle class="mini-dot" cx="68" cy="0" r="2"/>
-          <circle class="mini-dot" cx="17" cy="17" r="2"/>
-          <circle class="mini-dot" cx="0" cy="68" r="2"/>
-          <circle class="mini-dot" cx="-48.1" cy="48.1" r="2"/>
-          <circle class="mini-dot" cx="-76" cy="0" r="2"/>
-          <circle class="mini-dot" cx="-39.6" cy="-39.6" r="2"/>
+          <polygon class="mini-profile" points="0,-60 28.3,-28.3 60,0 14.1,14.1 0,60 -42.4,42.4 -80,0 -42.4,-42.4"/>
+          <circle class="mini-dot" cx="0" cy="-60" r="2"/>
+          <circle class="mini-dot" cx="28.3" cy="-28.3" r="2"/>
+          <circle class="mini-dot" cx="60" cy="0" r="2"/>
+          <circle class="mini-dot" cx="14.1" cy="14.1" r="2"/>
+          <circle class="mini-dot" cx="0" cy="60" r="2"/>
+          <circle class="mini-dot" cx="-42.4" cy="42.4" r="2"/>
+          <circle class="mini-dot" cx="-80" cy="0" r="2"/>
+          <circle class="mini-dot" cx="-42.4" cy="-42.4" r="2"/>
         </g>
         <text class="mini-axis-label" x="530" y="58" text-anchor="middle">Retrieval</text>
-        <text class="mini-axis-label" x="600" y="91" text-anchor="middle">Context</text>
-        <text class="mini-axis-label" x="622" y="148" text-anchor="middle">Synthesis</text>
-        <text class="mini-axis-label" x="600" y="207" text-anchor="middle">Comp.</text>
+        <text class="mini-axis-label" x="591" y="85" text-anchor="start">Context</text>
+        <text class="mini-axis-label" x="616" y="148" text-anchor="start">Synthesis</text>
+        <text class="mini-axis-label" x="591" y="211" text-anchor="start">Comp.</text>
         <text class="mini-axis-label" x="530" y="240" text-anchor="middle">Relational</text>
-        <text class="mini-axis-label" x="460" y="207" text-anchor="middle">Orch.</text>
-        <text class="mini-axis-label" x="438" y="148" text-anchor="middle">Gov.</text>
-        <text class="mini-axis-label" x="460" y="91" text-anchor="middle">Eval.</text>
+        <text class="mini-axis-label" x="469" y="211" text-anchor="end">Orch.</text>
+        <text class="mini-axis-label" x="444" y="148" text-anchor="end">Gov.</text>
+        <text class="mini-axis-label" x="469" y="85" text-anchor="end">Eval.</text>
         <text class="workload-name" x="530" y="262" text-anchor="middle">AML alert investigation</text>
         <text class="workload-detail" x="530" y="276" text-anchor="middle">K1 + K3 + K5 + K6 · G4–G5</text>
       </svg>
@@ -3127,24 +3144,22 @@
           <line class="l-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="l-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="l-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="l-profile" points="0,-68 53.7,-53.7 24,0 2.8,2.8 0,8 -5.7,5.7 -48,0 -22.6,-22.6"/>
-          <circle class="l-dot" cx="0" cy="-68" r="2"/>
-          <circle class="l-dot" cx="53.7" cy="-53.7" r="2"/>
-          <circle class="l-dot" cx="24" cy="0" r="2"/>
-          <circle class="l-dot" cx="2.8" cy="2.8" r="2"/>
-          <circle class="l-dot" cx="0" cy="8" r="2"/>
-          <circle class="l-dot" cx="-5.7" cy="5.7" r="2"/>
-          <circle class="l-dot" cx="-48" cy="0" r="2"/>
-          <circle class="l-dot" cx="-22.6" cy="-22.6" r="2"/>
+          <polygon class="l-profile" points="0,-60 56.6,-56.6 20,0 0,0 -40,0 -28.3,-28.3"/>
+          <circle class="l-dot" cx="0" cy="-60" r="2"/>
+          <circle class="l-dot" cx="56.6" cy="-56.6" r="2"/>
+          <circle class="l-dot" cx="20" cy="0" r="2"/>
+          <circle class="l-dot" cx="0" cy="0" r="2"/>
+          <circle class="l-dot" cx="-40" cy="0" r="2"/>
+          <circle class="l-dot" cx="-28.3" cy="-28.3" r="2"/>
         </g>
         <text class="l-axis-label" x="170" y="58" text-anchor="middle">Retrieval</text>
-        <text class="l-axis-label" x="240" y="91" text-anchor="middle">Context</text>
-        <text class="l-axis-label" x="262" y="148" text-anchor="middle">Synthesis</text>
-        <text class="l-axis-label" x="240" y="207" text-anchor="middle">Comp.</text>
+        <text class="l-axis-label" x="231" y="85" text-anchor="start">Context</text>
+        <text class="l-axis-label" x="256" y="148" text-anchor="start">Synthesis</text>
+        <text class="l-axis-label" x="231" y="211" text-anchor="start">Comp.</text>
         <text class="l-axis-label" x="170" y="240" text-anchor="middle">Relational</text>
-        <text class="l-axis-label" x="100" y="207" text-anchor="middle">Orch.</text>
-        <text class="l-axis-label" x="78" y="148" text-anchor="middle">Gov.</text>
-        <text class="l-axis-label" x="100" y="91" text-anchor="middle">Eval.</text>
+        <text class="l-axis-label" x="109" y="211" text-anchor="end">Orch.</text>
+        <text class="l-axis-label" x="84" y="148" text-anchor="end">Gov.</text>
+        <text class="l-axis-label" x="109" y="85" text-anchor="end">Eval.</text>
         <text class="l-name" x="170" y="262" text-anchor="middle">Contract clause lookup</text>
         <text class="l-detail" x="170" y="276" text-anchor="middle">K1 + K2 dominant</text>
 
@@ -3161,24 +3176,24 @@
           <line class="l-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="l-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="l-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="l-profile" points="0,-72 48.1,-48.1 76,0 2.8,2.8 0,24 -17,17 -68,0 -33.9,-33.9"/>
-          <circle class="l-dot" cx="0" cy="-72" r="2"/>
-          <circle class="l-dot" cx="48.1" cy="-48.1" r="2"/>
-          <circle class="l-dot" cx="76" cy="0" r="2"/>
-          <circle class="l-dot" cx="2.8" cy="2.8" r="2"/>
-          <circle class="l-dot" cx="0" cy="24" r="2"/>
-          <circle class="l-dot" cx="-17" cy="17" r="2"/>
-          <circle class="l-dot" cx="-68" cy="0" r="2"/>
-          <circle class="l-dot" cx="-33.9" cy="-33.9" r="2"/>
+          <polygon class="l-profile" points="0,-80 42.4,-42.4 80,0 0,0 0,20 -14.1,14.1 -60,0 -28.3,-28.3"/>
+          <circle class="l-dot" cx="0" cy="-80" r="2"/>
+          <circle class="l-dot" cx="42.4" cy="-42.4" r="2"/>
+          <circle class="l-dot" cx="80" cy="0" r="2"/>
+          <circle class="l-dot" cx="0" cy="0" r="2"/>
+          <circle class="l-dot" cx="0" cy="20" r="2"/>
+          <circle class="l-dot" cx="-14.1" cy="14.1" r="2"/>
+          <circle class="l-dot" cx="-60" cy="0" r="2"/>
+          <circle class="l-dot" cx="-28.3" cy="-28.3" r="2"/>
         </g>
         <text class="l-axis-label" x="530" y="58" text-anchor="middle">Retrieval</text>
-        <text class="l-axis-label" x="600" y="91" text-anchor="middle">Context</text>
-        <text class="l-axis-label" x="622" y="148" text-anchor="middle">Synthesis</text>
-        <text class="l-axis-label" x="600" y="207" text-anchor="middle">Comp.</text>
+        <text class="l-axis-label" x="591" y="85" text-anchor="start">Context</text>
+        <text class="l-axis-label" x="616" y="148" text-anchor="start">Synthesis</text>
+        <text class="l-axis-label" x="591" y="211" text-anchor="start">Comp.</text>
         <text class="l-axis-label" x="530" y="240" text-anchor="middle">Relational</text>
-        <text class="l-axis-label" x="460" y="207" text-anchor="middle">Orch.</text>
-        <text class="l-axis-label" x="438" y="148" text-anchor="middle">Gov.</text>
-        <text class="l-axis-label" x="460" y="91" text-anchor="middle">Eval.</text>
+        <text class="l-axis-label" x="469" y="211" text-anchor="end">Orch.</text>
+        <text class="l-axis-label" x="444" y="148" text-anchor="end">Gov.</text>
+        <text class="l-axis-label" x="469" y="85" text-anchor="end">Eval.</text>
         <text class="l-name" x="530" y="262" text-anchor="middle">Litigation discovery synthesis</text>
         <text class="l-detail" x="530" y="276" text-anchor="middle">K1 + K2 + K3 · G4</text>
       </svg>
@@ -3249,24 +3264,22 @@
           <line class="cs-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="cs-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="cs-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="cs-profile" points="0,-60 22.6,-22.6 16,0 2.8,2.8 0,4 -5.7,5.7 -32,0 -17,-17"/>
+          <polygon class="cs-profile" points="0,-60 28.3,-28.3 20,0 0,0 -40,0 -14.1,-14.1"/>
           <circle class="cs-dot" cx="0" cy="-60" r="2"/>
-          <circle class="cs-dot" cx="22.6" cy="-22.6" r="2"/>
-          <circle class="cs-dot" cx="16" cy="0" r="2"/>
-          <circle class="cs-dot" cx="2.8" cy="2.8" r="2"/>
-          <circle class="cs-dot" cx="0" cy="4" r="2"/>
-          <circle class="cs-dot" cx="-5.7" cy="5.7" r="2"/>
-          <circle class="cs-dot" cx="-32" cy="0" r="2"/>
-          <circle class="cs-dot" cx="-17" cy="-17" r="2"/>
+          <circle class="cs-dot" cx="28.3" cy="-28.3" r="2"/>
+          <circle class="cs-dot" cx="20" cy="0" r="2"/>
+          <circle class="cs-dot" cx="0" cy="0" r="2"/>
+          <circle class="cs-dot" cx="-40" cy="0" r="2"/>
+          <circle class="cs-dot" cx="-14.1" cy="-14.1" r="2"/>
         </g>
         <text class="cs-axis-label" x="170" y="58" text-anchor="middle">Retrieval</text>
-        <text class="cs-axis-label" x="240" y="91" text-anchor="middle">Context</text>
-        <text class="cs-axis-label" x="262" y="148" text-anchor="middle">Synthesis</text>
-        <text class="cs-axis-label" x="240" y="207" text-anchor="middle">Comp.</text>
+        <text class="cs-axis-label" x="231" y="85" text-anchor="start">Context</text>
+        <text class="cs-axis-label" x="256" y="148" text-anchor="start">Synthesis</text>
+        <text class="cs-axis-label" x="231" y="211" text-anchor="start">Comp.</text>
         <text class="cs-axis-label" x="170" y="240" text-anchor="middle">Relational</text>
-        <text class="cs-axis-label" x="100" y="207" text-anchor="middle">Orch.</text>
-        <text class="cs-axis-label" x="78" y="148" text-anchor="middle">Gov.</text>
-        <text class="cs-axis-label" x="100" y="91" text-anchor="middle">Eval.</text>
+        <text class="cs-axis-label" x="109" y="211" text-anchor="end">Orch.</text>
+        <text class="cs-axis-label" x="84" y="148" text-anchor="end">Gov.</text>
+        <text class="cs-axis-label" x="109" y="85" text-anchor="end">Eval.</text>
         <text class="cs-name" x="170" y="262" text-anchor="middle">Help-article search</text>
         <text class="cs-detail" x="170" y="276" text-anchor="middle">K0 + K1 dominant</text>
 
@@ -3283,26 +3296,26 @@
           <line class="cs-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="cs-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="cs-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="cs-profile" points="0,-56 28.3,-28.3 56,0 39.6,39.6 0,8 -48.1,48.1 -48,0 -28.3,-28.3"/>
-          <circle class="cs-dot" cx="0" cy="-56" r="2"/>
+          <polygon class="cs-profile" points="0,-60 28.3,-28.3 60,0 42.4,42.4 0,0 -42.4,42.4 -40,0 -28.3,-28.3"/>
+          <circle class="cs-dot" cx="0" cy="-60" r="2"/>
           <circle class="cs-dot" cx="28.3" cy="-28.3" r="2"/>
-          <circle class="cs-dot" cx="56" cy="0" r="2"/>
-          <circle class="cs-dot" cx="39.6" cy="39.6" r="2"/>
-          <circle class="cs-dot" cx="0" cy="8" r="2"/>
-          <circle class="cs-dot" cx="-48.1" cy="48.1" r="2"/>
-          <circle class="cs-dot" cx="-48" cy="0" r="2"/>
+          <circle class="cs-dot" cx="60" cy="0" r="2"/>
+          <circle class="cs-dot" cx="42.4" cy="42.4" r="2"/>
+          <circle class="cs-dot" cx="0" cy="0" r="2"/>
+          <circle class="cs-dot" cx="-42.4" cy="42.4" r="2"/>
+          <circle class="cs-dot" cx="-40" cy="0" r="2"/>
           <circle class="cs-dot" cx="-28.3" cy="-28.3" r="2"/>
         </g>
         <text class="cs-axis-label" x="530" y="58" text-anchor="middle">Retrieval</text>
-        <text class="cs-axis-label" x="600" y="91" text-anchor="middle">Context</text>
-        <text class="cs-axis-label" x="622" y="148" text-anchor="middle">Synthesis</text>
-        <text class="cs-axis-label" x="600" y="207" text-anchor="middle">Comp.</text>
+        <text class="cs-axis-label" x="591" y="85" text-anchor="start">Context</text>
+        <text class="cs-axis-label" x="616" y="148" text-anchor="start">Synthesis</text>
+        <text class="cs-axis-label" x="591" y="211" text-anchor="start">Comp.</text>
         <text class="cs-axis-label" x="530" y="240" text-anchor="middle">Relational</text>
-        <text class="cs-axis-label" x="460" y="207" text-anchor="middle">Orch.</text>
-        <text class="cs-axis-label" x="438" y="148" text-anchor="middle">Gov.</text>
-        <text class="cs-axis-label" x="460" y="91" text-anchor="middle">Eval.</text>
+        <text class="cs-axis-label" x="469" y="211" text-anchor="end">Orch.</text>
+        <text class="cs-axis-label" x="444" y="148" text-anchor="end">Gov.</text>
+        <text class="cs-axis-label" x="469" y="85" text-anchor="end">Eval.</text>
         <text class="cs-name" x="530" y="262" text-anchor="middle">Resolution agent</text>
-        <text class="cs-detail" x="530" y="276" text-anchor="middle">K1 + K3 + K4 + K6 · G3</text>
+        <text class="cs-detail" x="530" y="276" text-anchor="middle">K1 + K3 + K4 + K6 · G3 + audit log + approval gate</text>
       </svg>
     <figcaption aria-hidden="true"><strong>Figure 11c.</strong> Help-article search is dominated by
     retrieval; the resolution agent expands across synthesis,
@@ -3327,7 +3340,7 @@
     <td><strong>Resolution agent</strong> (Resolve a refund request:
     retrieve relevant policy, check ticket history, compute refund
     eligibility, escalate or act.)</td>
-    <td>K1 + K3 + K4 + K6; G3</td>
+    <td>K1 + K3 + K4 + K6; G3 plus audit log and approval gate</td>
     <td>Pulls structured and unstructured sources, computes against
     billing data, orchestrates tool calls and escalations.</td>
     </tr>
@@ -3367,24 +3380,22 @@
           <line class="se-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="se-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="se-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="se-profile" points="0,-60 22.6,-22.6 16,0 2.8,2.8 0,8 -5.7,5.7 -24,0 -17,-17"/>
+          <polygon class="se-profile" points="0,-60 28.3,-28.3 20,0 0,0 -20,0 -14.1,-14.1"/>
           <circle class="se-dot" cx="0" cy="-60" r="2"/>
-          <circle class="se-dot" cx="22.6" cy="-22.6" r="2"/>
-          <circle class="se-dot" cx="16" cy="0" r="2"/>
-          <circle class="se-dot" cx="2.8" cy="2.8" r="2"/>
-          <circle class="se-dot" cx="0" cy="8" r="2"/>
-          <circle class="se-dot" cx="-5.7" cy="5.7" r="2"/>
-          <circle class="se-dot" cx="-24" cy="0" r="2"/>
-          <circle class="se-dot" cx="-17" cy="-17" r="2"/>
+          <circle class="se-dot" cx="28.3" cy="-28.3" r="2"/>
+          <circle class="se-dot" cx="20" cy="0" r="2"/>
+          <circle class="se-dot" cx="0" cy="0" r="2"/>
+          <circle class="se-dot" cx="-20" cy="0" r="2"/>
+          <circle class="se-dot" cx="-14.1" cy="-14.1" r="2"/>
         </g>
         <text class="se-axis-label" x="170" y="58" text-anchor="middle">Retrieval</text>
-        <text class="se-axis-label" x="240" y="91" text-anchor="middle">Context</text>
-        <text class="se-axis-label" x="262" y="148" text-anchor="middle">Synthesis</text>
-        <text class="se-axis-label" x="240" y="207" text-anchor="middle">Comp.</text>
+        <text class="se-axis-label" x="231" y="85" text-anchor="start">Context</text>
+        <text class="se-axis-label" x="256" y="148" text-anchor="start">Synthesis</text>
+        <text class="se-axis-label" x="231" y="211" text-anchor="start">Comp.</text>
         <text class="se-axis-label" x="170" y="240" text-anchor="middle">Relational</text>
-        <text class="se-axis-label" x="100" y="207" text-anchor="middle">Orch.</text>
-        <text class="se-axis-label" x="78" y="148" text-anchor="middle">Gov.</text>
-        <text class="se-axis-label" x="100" y="91" text-anchor="middle">Eval.</text>
+        <text class="se-axis-label" x="109" y="211" text-anchor="end">Orch.</text>
+        <text class="se-axis-label" x="84" y="148" text-anchor="end">Gov.</text>
+        <text class="se-axis-label" x="109" y="85" text-anchor="end">Eval.</text>
         <text class="se-name" x="170" y="262" text-anchor="middle">Documentation search</text>
         <text class="se-detail" x="170" y="276" text-anchor="middle">K0 + K1 dominant</text>
 
@@ -3401,24 +3412,24 @@
           <line class="se-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="se-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="se-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="se-profile" points="0,-56 28.3,-28.3 60,0 22.6,22.6 0,68 -50.9,50.9 -40,0 -33.9,-33.9"/>
-          <circle class="se-dot" cx="0" cy="-56" r="2"/>
+          <polygon class="se-profile" points="0,-60 28.3,-28.3 60,0 28.3,28.3 0,60 -56.6,56.6 -40,0 -28.3,-28.3"/>
+          <circle class="se-dot" cx="0" cy="-60" r="2"/>
           <circle class="se-dot" cx="28.3" cy="-28.3" r="2"/>
           <circle class="se-dot" cx="60" cy="0" r="2"/>
-          <circle class="se-dot" cx="22.6" cy="22.6" r="2"/>
-          <circle class="se-dot" cx="0" cy="68" r="2"/>
-          <circle class="se-dot" cx="-50.9" cy="50.9" r="2"/>
+          <circle class="se-dot" cx="28.3" cy="28.3" r="2"/>
+          <circle class="se-dot" cx="0" cy="60" r="2"/>
+          <circle class="se-dot" cx="-56.6" cy="56.6" r="2"/>
           <circle class="se-dot" cx="-40" cy="0" r="2"/>
-          <circle class="se-dot" cx="-33.9" cy="-33.9" r="2"/>
+          <circle class="se-dot" cx="-28.3" cy="-28.3" r="2"/>
         </g>
         <text class="se-axis-label" x="530" y="58" text-anchor="middle">Retrieval</text>
-        <text class="se-axis-label" x="600" y="91" text-anchor="middle">Context</text>
-        <text class="se-axis-label" x="622" y="148" text-anchor="middle">Synthesis</text>
-        <text class="se-axis-label" x="600" y="207" text-anchor="middle">Comp.</text>
+        <text class="se-axis-label" x="591" y="85" text-anchor="start">Context</text>
+        <text class="se-axis-label" x="616" y="148" text-anchor="start">Synthesis</text>
+        <text class="se-axis-label" x="591" y="211" text-anchor="start">Comp.</text>
         <text class="se-axis-label" x="530" y="240" text-anchor="middle">Relational</text>
-        <text class="se-axis-label" x="460" y="207" text-anchor="middle">Orch.</text>
-        <text class="se-axis-label" x="438" y="148" text-anchor="middle">Gov.</text>
-        <text class="se-axis-label" x="460" y="91" text-anchor="middle">Eval.</text>
+        <text class="se-axis-label" x="469" y="211" text-anchor="end">Orch.</text>
+        <text class="se-axis-label" x="444" y="148" text-anchor="end">Gov.</text>
+        <text class="se-axis-label" x="469" y="85" text-anchor="end">Eval.</text>
         <text class="se-name" x="530" y="262" text-anchor="middle">Repository agent</text>
         <text class="se-detail" x="530" y="276" text-anchor="middle">K1 + K3 + K5 + K6 · G3</text>
       </svg>
@@ -3484,24 +3495,22 @@
           <line class="cp-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="cp-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="cp-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="cp-profile" points="0,-64 48.1,-48.1 24,0 2.8,2.8 0,8 -5.7,5.7 -40,0 -17,-17"/>
-          <circle class="cp-dot" cx="0" cy="-64" r="2"/>
-          <circle class="cp-dot" cx="48.1" cy="-48.1" r="2"/>
-          <circle class="cp-dot" cx="24" cy="0" r="2"/>
-          <circle class="cp-dot" cx="2.8" cy="2.8" r="2"/>
-          <circle class="cp-dot" cx="0" cy="8" r="2"/>
-          <circle class="cp-dot" cx="-5.7" cy="5.7" r="2"/>
+          <polygon class="cp-profile" points="0,-60 42.4,-42.4 20,0 0,0 -40,0 -14.1,-14.1"/>
+          <circle class="cp-dot" cx="0" cy="-60" r="2"/>
+          <circle class="cp-dot" cx="42.4" cy="-42.4" r="2"/>
+          <circle class="cp-dot" cx="20" cy="0" r="2"/>
+          <circle class="cp-dot" cx="0" cy="0" r="2"/>
           <circle class="cp-dot" cx="-40" cy="0" r="2"/>
-          <circle class="cp-dot" cx="-17" cy="-17" r="2"/>
+          <circle class="cp-dot" cx="-14.1" cy="-14.1" r="2"/>
         </g>
         <text class="cp-axis-label" x="170" y="58" text-anchor="middle">Retrieval</text>
-        <text class="cp-axis-label" x="240" y="91" text-anchor="middle">Context</text>
-        <text class="cp-axis-label" x="262" y="148" text-anchor="middle">Synthesis</text>
-        <text class="cp-axis-label" x="240" y="207" text-anchor="middle">Comp.</text>
+        <text class="cp-axis-label" x="231" y="85" text-anchor="start">Context</text>
+        <text class="cp-axis-label" x="256" y="148" text-anchor="start">Synthesis</text>
+        <text class="cp-axis-label" x="231" y="211" text-anchor="start">Comp.</text>
         <text class="cp-axis-label" x="170" y="240" text-anchor="middle">Relational</text>
-        <text class="cp-axis-label" x="100" y="207" text-anchor="middle">Orch.</text>
-        <text class="cp-axis-label" x="78" y="148" text-anchor="middle">Gov.</text>
-        <text class="cp-axis-label" x="100" y="91" text-anchor="middle">Eval.</text>
+        <text class="cp-axis-label" x="109" y="211" text-anchor="end">Orch.</text>
+        <text class="cp-axis-label" x="84" y="148" text-anchor="end">Gov.</text>
+        <text class="cp-axis-label" x="109" y="85" text-anchor="end">Eval.</text>
         <text class="cp-name" x="170" y="262" text-anchor="middle">Policy lookup by jurisdiction</text>
         <text class="cp-detail" x="170" y="276" text-anchor="middle">K1 + K2 · G2</text>
 
@@ -3518,24 +3527,22 @@
           <line class="cp-axis" x1="0" y1="0" x2="-56.6" y2="-56.6"/>
           <line class="cp-axis" x1="0" y1="0" x2="0" y2="-80"/>
           <line class="cp-axis" x1="0" y1="0" x2="56.6" y2="-56.6"/>
-          <polygon class="cp-profile" points="0,-68 50.9,-50.9 76,0 5.7,5.7 0,24 -17,17 -68,0 -39.6,-39.6"/>
-          <circle class="cp-dot" cx="0" cy="-68" r="2"/>
-          <circle class="cp-dot" cx="50.9" cy="-50.9" r="2"/>
-          <circle class="cp-dot" cx="76" cy="0" r="2"/>
-          <circle class="cp-dot" cx="5.7" cy="5.7" r="2"/>
-          <circle class="cp-dot" cx="0" cy="24" r="2"/>
-          <circle class="cp-dot" cx="-17" cy="17" r="2"/>
-          <circle class="cp-dot" cx="-68" cy="0" r="2"/>
-          <circle class="cp-dot" cx="-39.6" cy="-39.6" r="2"/>
+          <polygon class="cp-profile" points="0,-60 56.6,-56.6 80,0 0,0 -60,0 -42.4,-42.4"/>
+          <circle class="cp-dot" cx="0" cy="-60" r="2"/>
+          <circle class="cp-dot" cx="56.6" cy="-56.6" r="2"/>
+          <circle class="cp-dot" cx="80" cy="0" r="2"/>
+          <circle class="cp-dot" cx="0" cy="0" r="2"/>
+          <circle class="cp-dot" cx="-60" cy="0" r="2"/>
+          <circle class="cp-dot" cx="-42.4" cy="-42.4" r="2"/>
         </g>
         <text class="cp-axis-label" x="530" y="58" text-anchor="middle">Retrieval</text>
-        <text class="cp-axis-label" x="600" y="91" text-anchor="middle">Context</text>
-        <text class="cp-axis-label" x="622" y="148" text-anchor="middle">Synthesis</text>
-        <text class="cp-axis-label" x="600" y="207" text-anchor="middle">Comp.</text>
+        <text class="cp-axis-label" x="591" y="85" text-anchor="start">Context</text>
+        <text class="cp-axis-label" x="616" y="148" text-anchor="start">Synthesis</text>
+        <text class="cp-axis-label" x="591" y="211" text-anchor="start">Comp.</text>
         <text class="cp-axis-label" x="530" y="240" text-anchor="middle">Relational</text>
-        <text class="cp-axis-label" x="460" y="207" text-anchor="middle">Orch.</text>
-        <text class="cp-axis-label" x="438" y="148" text-anchor="middle">Gov.</text>
-        <text class="cp-axis-label" x="460" y="91" text-anchor="middle">Eval.</text>
+        <text class="cp-axis-label" x="469" y="211" text-anchor="end">Orch.</text>
+        <text class="cp-axis-label" x="444" y="148" text-anchor="end">Gov.</text>
+        <text class="cp-axis-label" x="469" y="85" text-anchor="end">Eval.</text>
         <text class="cp-name" x="530" y="262" text-anchor="middle">Cross-jurisdictional report</text>
         <text class="cp-detail" x="530" y="276" text-anchor="middle">K1 + K2 + K3 · G4</text>
       </svg>
@@ -3984,7 +3991,7 @@
     at generation time? What is the measured lag between source update
     and index update? How does it answer as-of queries that fall outside
     the indexed historical range; does it surface "not valid as of
-    <date>" or silently return a current-as-of-now answer?</li>
+    [date]" or silently return a current-as-of-now answer?</li>
     <li>What format does knowledge arrive and leave in, and does that
     format carry permission and provenance metadata, or is governance
     enforced only at the operation layer? A portable interchange format
@@ -4035,30 +4042,30 @@
           <line class="tpl-axis" x1="0" y1="0" x2="0" y2="-130"/>
           <line class="tpl-axis" x1="0" y1="0" x2="91.9" y2="-91.9"/>
 
-          <polygon class="tpl-target" points="0,-104 64.3,-64.3 110.5,0 36.8,36.8 0,26 -50.6,50.6 -110.5,0 -55.2,-55.2"/>
-          <circle class="tpl-target-dot" cx="0" cy="-104" r="3"/>
-          <circle class="tpl-target-dot" cx="64.3" cy="-64.3" r="3"/>
-          <circle class="tpl-target-dot" cx="110.5" cy="0" r="3"/>
-          <circle class="tpl-target-dot" cx="36.8" cy="36.8" r="3"/>
-          <circle class="tpl-target-dot" cx="0" cy="26" r="3"/>
-          <circle class="tpl-target-dot" cx="-50.6" cy="50.6" r="3"/>
-          <circle class="tpl-target-dot" cx="-110.5" cy="0" r="3"/>
-          <circle class="tpl-target-dot" cx="-55.2" cy="-55.2" r="3"/>
+          <polygon class="tpl-target" points="0,-97.5 69,-69 130,0 46,46 0,32.5 -46,46 -130,0 -46,-46"/>
+          <circle class="tpl-target-dot" cx="0" cy="-97.5" r="3"/>
+          <circle class="tpl-target-dot" cx="69" cy="-69" r="3"/>
+          <circle class="tpl-target-dot" cx="130" cy="0" r="3"/>
+          <circle class="tpl-target-dot" cx="46" cy="46" r="3"/>
+          <circle class="tpl-target-dot" cx="0" cy="32.5" r="3"/>
+          <circle class="tpl-target-dot" cx="-46" cy="46" r="3"/>
+          <circle class="tpl-target-dot" cx="-130" cy="0" r="3"/>
+          <circle class="tpl-target-dot" cx="-46" cy="-46" r="3"/>
 
-          <polygon class="tpl-current" points="0,-71.5 46,-46 58.5,0 13.8,13.8 0,13 -23,23 -65,0 -32.2,-32.2"/>
-          <circle class="tpl-current-dot" cx="0" cy="-71.5" r="2.5"/>
+          <polygon class="tpl-current" points="0,-65 46,-46 65,0 23,23 0,0 -23,23 -65,0 -23,-23"/>
+          <circle class="tpl-current-dot" cx="0" cy="-65" r="2.5"/>
           <circle class="tpl-current-dot" cx="46" cy="-46" r="2.5"/>
-          <circle class="tpl-current-dot" cx="58.5" cy="0" r="2.5"/>
-          <circle class="tpl-current-dot" cx="13.8" cy="13.8" r="2.5"/>
-          <circle class="tpl-current-dot" cx="0" cy="13" r="2.5"/>
+          <circle class="tpl-current-dot" cx="65" cy="0" r="2.5"/>
+          <circle class="tpl-current-dot" cx="23" cy="23" r="2.5"/>
+          <circle class="tpl-current-dot" cx="0" cy="0" r="2.5"/>
           <circle class="tpl-current-dot" cx="-23" cy="23" r="2.5"/>
           <circle class="tpl-current-dot" cx="-65" cy="0" r="2.5"/>
-          <circle class="tpl-current-dot" cx="-32.2" cy="-32.2" r="2.5"/>
+          <circle class="tpl-current-dot" cx="-23" cy="-23" r="2.5"/>
 
-          <line x1="0" y1="-72" x2="0" y2="-104" stroke="#8b5a2b" stroke-width="1" stroke-dasharray="2 2"/>
+          <line x1="0" y1="-65" x2="0" y2="-97.5" stroke="#8b5a2b" stroke-width="1" stroke-dasharray="2 2"/>
         </g>
 
-        <text class="tpl-axis-label" x="380" y="118" text-anchor="middle">Retrieval</text>
+        <text class="tpl-axis-label" x="380" y="112" text-anchor="middle">Retrieval</text>
         <text class="tpl-axis-label" x="490" y="160" text-anchor="start">Context</text>
         <text class="tpl-axis-label" x="540" y="274" text-anchor="start">Synthesis</text>
         <text class="tpl-axis-label" x="490" y="386" text-anchor="start">Computation</text>
@@ -4067,7 +4074,7 @@
         <text class="tpl-axis-label" x="222" y="274" text-anchor="end">Governance</text>
         <text class="tpl-axis-label" x="270" y="160" text-anchor="end">Evaluation</text>
 
-        <text class="tpl-anchor-q" x="380" y="135" text-anchor="middle">Recall? Filter granularity?</text>
+        <text class="tpl-anchor-q" x="380" y="128" text-anchor="middle">Recall? Filter granularity?</text>
         <text class="tpl-anchor-q" x="490" y="176" text-anchor="start">Section-aware? Hierarchy?</text>
         <text class="tpl-anchor-q" x="540" y="290" text-anchor="start">Multi-source? Contradictions?</text>
         <text class="tpl-anchor-q" x="490" y="402" text-anchor="start">Exact, verifiable answers?</text>
@@ -4076,8 +4083,8 @@
         <text class="tpl-anchor-q" x="222" y="290" text-anchor="end">Permissions? Audit? Gates?</text>
         <text class="tpl-anchor-q" x="270" y="176" text-anchor="end">Confidence? Abstention?</text>
 
-        <text class="tpl-gap-label" x="395" y="186" text-anchor="start">gap</text>
-        <line x1="395" y1="183" x2="384" y2="178" stroke="#8b5a2b" stroke-width="1"/>
+        <text class="tpl-gap-label" x="398" y="193" text-anchor="start">gap</text>
+        <line x1="395" y1="189" x2="384" y2="189" stroke="#8b5a2b" stroke-width="1"/>
 
         <g transform="translate(160 484)">
           <rect x="0" y="0" width="14" height="14" fill="rgba(139, 90, 43, 0.16)" stroke="#8b5a2b" stroke-width="1.5" stroke-dasharray="3 2"/>
@@ -4251,13 +4258,13 @@
     <p>The template, filled in for the <strong>Resolution agent</strong>
     workload of <a href="#113-customer-support--two-workloads-two-profiles">§11.3</a> — <em>resolve a refund request: retrieve relevant
     policy, check ticket history, compute refund eligibility, escalate
-    or act</em> (profile <strong>K1 + K3 + K4 + K6; G3</strong>). This
-    is an illustrative shape, consistent with the <a href="#11-reasoning-operations-and-control-operations">§11</a> disclaimer, not a
-    measurement of a named deployment. <em>Current</em> and <em>Gap</em>
-    are left blank because a workload profiled before a system exists
-    has nothing to observe; in real use, fill <em>Current</em> from the
-    system's measured behavior and read <em>Gap</em> as Target −
-    Current.</p>
+    or act</em> (profile <strong>K1 + K3 + K4 + K6; G3 plus audit log
+    and approval gate</strong>). This is an illustrative shape,
+    consistent with the <a href="#11-reasoning-operations-and-control-operations">§11</a> disclaimer, not a measurement of a named
+    deployment. <em>Current</em> and <em>Gap</em> are left blank because
+    a workload profiled before a system exists has nothing to observe;
+    in real use, fill <em>Current</em> from the system's measured
+    behavior and read <em>Gap</em> as Target − Current.</p>
     <table>
     <thead>
     <tr>
@@ -4321,8 +4328,9 @@
     <td>Governance</td>
     <td>Provenance, an approval gate before acting, an audit trail?</td>
     <td>—</td>
-    <td>G3 — provenance plus an approval gate on the act/escalate
-    step</td>
+    <td>G3 (provenance, freshness, evidence sufficiency), plus two
+    controls named from higher bundles: an audit log (G4) and a
+    human-approval gate before a refund is issued (G5)</td>
     <td>—</td>
     </tr>
     <tr>
@@ -4368,11 +4376,13 @@
     </tbody>
     </table>
     <p>The point of the worked example is the shape: K2 stays low and K5
-    is absent because the workload does not demand them, governance sits
-    at G3 (provenance and an approval gate) rather than the audit-grade
-    G4 of the <a href="#112-legal--two-workloads-two-profiles">§11.2</a>/<a href="#115-compliance--two-workloads-two-profiles">§11.5</a> compliance workloads, and the
+    is absent because the workload does not demand them, governance is
+    G3 plus an audit log and an approval gate, and the
     interactive-latency budget is part of the profile, not an
-    afterthought.</p>
+    afterthought. A refund is a consequential action, so <a href="#91-governance-prerequisites-by-capability-class">§9.1</a> requires
+    the G5 approval gate. The profile names that gate and the audit log
+    directly because the workload does not call for the rest of G4 and
+    G5, such as redaction.</p>
     <hr />
     </section>
     </section>
@@ -4509,8 +4519,9 @@
     <section id="a3-govern-and-evaluate-as-layer-4-cross-cutters"
     class="level3">
     <h3>A.3 Govern and Evaluate as layer-4 cross-cutters</h3>
-    <p>Governance and Evaluation pass all five conditions of the
-    membership test but are not assigned K-numbers. They operate as
+    <p>Governance and Evaluation meet four of the five conditions of the
+    membership test and fail the third: they sit at layer 4, not layer
+    3. That is why they carry no K-numbers. They operate as
     <strong>layer-4 cross-cutters</strong>: they wrap every K-operation
     instead of being one. They have their own scales (G0–G5 in <a href="#9-trust-and-governance">§9</a> and
     the <a href="#81-answerability-and-abstention">§8.1</a> normative table), and the <a href="#4-a-capability-stack-for-knowledge-augmented-systems">§4</a> dimensions table lists them
@@ -4667,7 +4678,7 @@
     <figure id="fig-C">
     <svg viewBox="0 0 1220 744" role="img" xmlns="http://www.w3.org/2000/svg">
   <title>Where each external standard lives in the KAS five-layer model</title>
-  <desc>The five orthogonal layers of a KAS profile, with each related standard located in the model: OKF at Layer 1 (source of truth), MCP at Layer 2 (access pattern), KAS at Layers 3 and 4 (knowledge operation and control plane), and A2A / AGNTCY at Layer 5 (consumer). No layer is emphasized over the others.</desc>
+  <desc>The five orthogonal layers of a KAS profile, with each related standard located in the model: OKF at Layer 1 (source of truth), MCP across Layers 2 and 3 (reaching sources and exposing operations), KAS at Layers 3 and 4 (knowledge operation and control plane), and A2A / AGNTCY at Layer 5 (consumer). No layer is emphasized over the others.</desc>
 
   <defs>
     <style>
@@ -4729,8 +4740,9 @@
     <text class="num-neutral" x="92" y="552" text-anchor="middle">2</text>
     <text class="lbl"  x="172" y="526">ACCESS PATTERN</text>
     <text class="vals" x="172" y="560">BM25 · Vector · Hybrid · SQL · Graph traversal · API</text>
-    <rect class="badge-neutral" x="930" y="511" width="240" height="46" rx="7"/>
-    <text class="badge-neutral-text" x="1050" y="543" text-anchor="middle">MCP</text>
+    
+    <rect class="badge-neutral" x="930" y="441" width="240" height="116" rx="7"/>
+    <text class="badge-neutral-text" x="1050" y="508" text-anchor="middle">MCP</text>
   </g>
 
   <g>
@@ -4745,10 +4757,11 @@
 </svg>
     <figcaption aria-hidden="true">The five-layer model (<a href="#61-five-orthogonal-layers">§6.1</a>) locates
     each related standard on the layer it addresses: a substrate format
-    (OKF) at layer 1, an access protocol (MCP) at layer 2, KAS at the
-    operation and control layers 3–4, and agent-interop standards (A2A,
-    AGNTCY) at the consumer layer 5. Sitting on different layers is why
-    they compose rather than compete.</figcaption>
+    (OKF) at layer 1, a protocol for reaching sources and exposing
+    operations (MCP) across layers 2–3, KAS at the operation and control
+    layers 3–4, and agent-interop standards (A2A, AGNTCY) at the
+    consumer layer 5. MCP and KAS meet at layer 3 without competing: MCP
+    carries the call, KAS classifies what the call does.</figcaption>
     </figure>
     <section id="c1-agntcy--oasf" class="level3">
     <h3>C.1 AGNTCY / OASF</h3>
@@ -4767,7 +4780,7 @@
     co-exist; they do not stack.</p>
     <p>That said, AGNTCY's OASF needs <strong>some</strong> vocabulary
     to describe what each agent does so that other agents can discover
-    it. That vocabulary, OASF's 15-category skill taxonomy [17],
+    it. That vocabulary, OASF's 18-category skill taxonomy [17],
     independently names several operations the KAS dimensions also name.
     The overlap is incidental, not architectural: OASF positions skills
     as something an agent can perform <em>for other agents to
@@ -4784,10 +4797,11 @@
     implies that the named OASF skills, <em>if</em> present, would have
     to be performed <em>to a normative standard</em> described in <a href="#81-answerability-and-abstention">§8.1</a> /
     <a href="#123-vendor-evaluation-checklist">§12.3</a>, not merely that the agent self-attests them. The skill IDs
-    are verified against OASF v1.0.0 (released 2026-02-12; mapping
-    re-verified 2026-06-10); skill 103 sits under
-    <code>natural_language_processing</code> as <em>Information
-    Retrieval and Synthesis</em>.</p>
+    are verified against OASF v1.2.0 (released 2026-12-17; mapping
+    verified 2026-12-28). OASF rebuilt and renumbered its taxonomy in
+    v1.1.0, so an ID means nothing without its schema version: 601 was
+    <em>Retrieval of Information</em> in v1.0.0 and falls under
+    <em>Software Engineering</em> now.</p>
     <table>
     <thead>
     <tr>
@@ -4799,56 +4813,57 @@
     <tbody>
     <tr>
     <td>Retrieval control (K0/K1)</td>
-    <td>6 (RAG family); 601 <em>Retrieval of Information</em>;
-    60101–60103 <em>Indexing / Search / Document Retrieval</em>; 103
-    <em>Information Retrieval and Synthesis</em></td>
-    <td>OASF treats RAG as one skill family; KAS splits K0 vs K1 by
+    <td>706 <em>Retrieval-Augmented Generation</em> (70603
+    <em>Reranking</em>); 707 <em>Embeddings and Vector Search</em>
+    (70702 <em>Vector Search</em>, 70704 <em>Hybrid Search</em>)</td>
+    <td>OASF names the retrieval technique; KAS splits K0 vs K1 by
     whether retrieval is scoped to a typed predicate, not by governance
     presence (<a href="#52-k1--scoped-retrieval">§5.2</a>).</td>
     </tr>
     <tr>
     <td>Context modeling (K2)</td>
-    <td>No direct OASF skill; closest is 103 <em>Information Retrieval
-    and Synthesis</em></td>
-    <td>The two vocabularies differ in granularity here: KAS draws a
+    <td>No direct OASF skill; closest is 130501 <em>Document
+    Parsing</em></td>
+    <td>Parsing prepares structure upstream (<a href="#42-knowledge-preparation-prerequisites">§4.2</a>). KAS draws a
     structure-addressing distinction (<a href="#53-k2--contextual-understanding">§5.3</a>) that OASF's current skill
     set does not name separately.</td>
     </tr>
     <tr>
     <td>Synthesis (K3)</td>
-    <td>103 <em>Information Retrieval and Synthesis</em> (leaf 10303
-    <em>Knowledge Synthesis</em>); partial 1504 <em>Hypothesis
-    Generation</em></td>
+    <td>130202 <em>Information Synthesis</em>; partial 130102
+    <em>Literature Review</em>, 130107 <em>Deep Research</em></td>
     <td>OASF does not name contradiction detection; KAS <a href="#54-k3--cross-source-synthesis">§5.4</a> makes it
     explicit.</td>
     </tr>
     <tr>
     <td>Computation (K4)</td>
-    <td>14 <em>Tool Interaction</em>: 1401 <em>API Schema
-    Understanding</em>, 1402 <em>Workflow Automation</em>, 1403 <em>Tool
-    Use Planning</em></td>
-    <td>OASF treats computation as tool-use; KAS treats it as a
-    knowledge operation regardless of whether tools mediate it.</td>
+    <td>80301 <em>Query Generation</em>; partial 70604 <em>Document or
+    Database Question Answering</em></td>
+    <td>OASF names generating the query; KAS K4 also requires executing
+    it and verifying the result.</td>
     </tr>
     <tr>
     <td>Relational reasoning (K5)</td>
-    <td>15 <em>Advanced Reasoning &amp; Planning</em>: 1502
-    <em>Long-Horizon Reasoning</em></td>
-    <td>Multi-hop traversal is not a named OASF skill at the leaf
-    level.</td>
+    <td>No direct OASF skill; closest are 80104 <em>Graph Database
+    Operations</em> and 1503 <em>Long-Horizon Reasoning</em></td>
+    <td>Multi-hop traversal is not a named OASF skill. 80104 names the
+    store, which K5 does not depend on.</td>
     </tr>
     <tr>
     <td>Orchestration (K6)</td>
-    <td>10 <em>Agent Orchestration</em>: 1001 <em>Task
-    Decomposition</em>, 1003 <em>Multi-Agent Planning</em></td>
+    <td>709 <em>Agent Orchestration</em>: 70902 <em>Task
+    Decomposition</em>, 70904 <em>Multi-Agent Planning</em>, 70906
+    <em>Agentic Workflow Orchestration</em>; 1701 <em>Tool Use
+    Planning</em></td>
     <td>The vocabulary surfaces align closely here; the named OASF
     skills cover the same ground K6 names.</td>
     </tr>
     <tr>
     <td>Governance (G0–G5, cross-cutting)</td>
-    <td>13 <em>Governance &amp; Compliance</em>: 1301 <em>Policy
-    Mapping</em>, 1302 <em>Compliance Assessment</em>, 1303 <em>Audit
-    Trail Summarization</em>, 1304 <em>Risk Classification</em></td>
+    <td>18 <em>Governance, Compliance and Ethics</em>: 1801
+    <em>Compliance Assessment</em>, 1802 <em>Policy Mapping</em>, 1803
+    <em>Risk Classification</em>, 1804 <em>Audit Trail
+    Summarization</em></td>
     <td>OASF positions governance as skills an agent performs <em>for
     others</em>; KAS positions it as cross-cutting properties an agent
     must enforce <em>over its own outputs</em>. Same vocabulary surface,
@@ -4856,9 +4871,9 @@
     </tr>
     <tr>
     <td>Evaluation (cross-cutting)</td>
-    <td>11 <em>Evaluation &amp; Monitoring</em>: 1101 <em>Benchmark
-    Execution</em>, 1103 <em>Quality Evaluation</em>, 1104 <em>Anomaly
-    Detection</em>, 1105 <em>Performance Monitoring</em></td>
+    <td>710 <em>Model and Agent Evaluation</em>: 71002 <em>Agent
+    Evaluation</em>, 71004 <em>Benchmark Execution</em>, 71005
+    <em>Quality Evaluation</em></td>
     <td>OASF's evaluation is what an agent does for others; KAS <a href="#81-answerability-and-abstention">§8.1</a>
     evaluation is the discipline applied to the agent (calibrated
     abstention, false-abstention rate, claim-level provenance).
@@ -4869,18 +4884,23 @@
     </section>
     <section id="c2-open-knowledge-format-okf" class="level3">
     <h3>C.2 Open Knowledge Format (OKF)</h3>
-    <p>The <strong>Open Knowledge Format</strong> (OKF v0.1, Google
-    Cloud, 2026 [32][33]) is a substrate-representation standard: a
+    <p>The <strong>Open Knowledge Format</strong> (OKF v0.3, Google
+    Cloud, 2026 [32][33][34]) is a substrate-representation standard: a
     Knowledge Bundle is a directory tree of markdown files, each concept
     one document with YAML frontmatter, the only required field being
     <code>type</code>. Relationships between concepts are plain markdown
     links whose kind is conveyed by surrounding prose rather than typed
-    by the link. Provenance is a <code># Citations</code> section plus,
-    where the bundle is distributed via git, its history. The launch
-    framing is that "the format itself is the contribution" [33] — and
-    on the five-layer model (<a href="#61-five-orthogonal-layers">§6.1</a>) it is a layer-1 artifact, the
-    representation of the source of truth, an early vendor-backed
-    standard for the <a href="#42-knowledge-preparation-prerequisites">§4.2</a> preparation layer the framework leans on.</p>
+    by the link. Provenance, which v0.1 kept in a
+    <code># Citations</code> section of the body, has been structured
+    frontmatter since v0.2: a <code>sources</code> list that individual
+    claims can point into, a record of what generated the content, and
+    verification events from which a consumer derives a trust tier.
+    <code>status</code> and <code>stale_after</code> mark lifecycle and
+    freshness. The launch framing is that "the format itself is the
+    contribution" [33] — and on the five-layer model (<a href="#61-five-orthogonal-layers">§6.1</a>) it is a
+    layer-1 artifact, the representation of the source of truth, an
+    early vendor-backed standard for the <a href="#42-knowledge-preparation-prerequisites">§4.2</a> preparation layer the
+    framework leans on.</p>
     <p>That placement is the whole relationship. KAS classifies
     operations at layers 3–4; OKF represents the substrate at layer 1;
     the two do not compete, and adopting OKF tells you nothing about a
@@ -4889,11 +4909,17 @@
     a fixed taxonomy, storage/serving/query infrastructure, and
     replacing domain-specific schemas (it references Avro, Protobuf, and
     OpenAPI rather than subsuming them); beyond those, it provides no
-    mechanism for governance, access control, or computation. The table
-    reads each OKF construct as substrate: what a <em>consuming
-    system</em> could build on it, and what that system must still
-    supply itself. The operation belongs to the system, not the format;
-    OKF is what it reads from.</p>
+    enforcement of governance or access control. The specification says
+    so of its own trust tiers, which are "advisory signals, not access
+    control" [32]. Computation comes closest to an operation: an
+    <em>Attested Computation</em> concept declares a sanctioned query,
+    its parameters, and the executor and attester that should run and
+    check it, but both of those live outside the bundle. (Verified
+    against the v0.3 specification, 2026-12-28.) The table reads each
+    OKF construct as substrate: what a <em>consuming system</em> could
+    build on it, and what that system must still supply itself. The
+    operation belongs to the system, not the format; OKF is what it
+    reads from.</p>
     <table>
     <thead>
     <tr>
@@ -4911,12 +4937,21 @@
     <td>Enforcement of the scope; permission-aware scoping (G2)</td>
     </tr>
     <tr>
-    <td><code># Citations</code>, <code>timestamp</code>,
-    <code>log.md</code>, git history</td>
-    <td>Source attributions a G1 control plane could surface, and inputs
-    a G3 freshness check could read</td>
-    <td>Any actual enforcement — permission, freshness, audit
-    (G2/G3/G4); a format stores, a system enforces</td>
+    <td><code>sources</code>, <code>generated</code>,
+    <code>log.md</code></td>
+    <td>Source attributions, down to the claim, that a G1 control plane
+    could surface</td>
+    <td>Resolving the source at answer time; the audit log of what was
+    accessed (G4)</td>
+    </tr>
+    <tr>
+    <td><code>verified</code>, <code>status</code>,
+    <code>stale_after</code></td>
+    <td>Trust, lifecycle, and freshness inputs a G3 check could
+    read</td>
+    <td>The check itself, and the refusal or warning when it fails (G3);
+    permission enforcement (G2). A format records, a system
+    enforces</td>
     </tr>
     <tr>
     <td><code># Schema</code> / <code># Examples</code> headings</td>
@@ -4936,6 +4971,13 @@
     <td><code>resource</code> URI</td>
     <td>A pointer a K4 implementation could fetch and compute over</td>
     <td>The computation itself (K4)</td>
+    </tr>
+    <tr>
+    <td><code>Attested Computation</code></td>
+    <td>A sanctioned, parameterized query a K4 implementation could run
+    instead of writing its own</td>
+    <td>The executor, the attester, and withholding a value whose
+    attestation fails (K4)</td>
     </tr>
     </tbody>
     </table>
@@ -5066,12 +5108,16 @@
     Survey</em>. arXiv. <a
     href="https://arxiv.org/abs/2312.10997">https://arxiv.org/abs/2312.10997</a>
     (original submission 2023-12-18; current major revision 2024).</p>
-    <p>[12] Anthropic. (2024, November 25). <em>Introducing the Model
-    Context Protocol</em>. <a
-    href="https://www.anthropic.com/news/model-context-protocol">https://www.anthropic.com/news/model-context-protocol</a></p>
-    <p>[13] Google Developers Blog. (2025, April 9). <em>Announcing the
-    Agent2Agent Protocol (A2A)</em>. <a
-    href="https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/">https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/</a></p>
+    <p>[12] Model Context Protocol. (2026). <em>Model Context Protocol
+    Specification</em> (revision 2026-07-28). <a
+    href="https://modelcontextprotocol.io/specification/2026-07-28">https://modelcontextprotocol.io/specification/2026-07-28</a>
+    (first announced by Anthropic, 2024-11-25: <a
+    href="https://www.anthropic.com/news/model-context-protocol">https://www.anthropic.com/news/model-context-protocol</a>).</p>
+    <p>[13] A2A Project. (2026). <em>Agent2Agent (A2A) Protocol
+    Specification</em> (version 1.0). Linux Foundation. <a
+    href="https://a2a-protocol.org/latest/specification/">https://a2a-protocol.org/latest/specification/</a>
+    (first announced by Google, 2025-04-09: <a
+    href="https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/">https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/</a>).</p>
     <p>[14] Linux Foundation. (2025, June). <em>Linux Foundation
     Launches the Agent2Agent Protocol Project to Enable Secure,
     Intelligent Communication Between AI Agents</em> [Press release]. <a
@@ -5083,12 +5129,12 @@
     Welcomes the AGNTCY Project to Build the Internet of Agents</em>
     [Press release]. <a
     href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agntcy-project">https://www.linuxfoundation.org/press/linux-foundation-welcomes-agntcy-project</a></p>
-    <p>[17] AGNTCY. (2025). <em>Open Agentic Schema Framework (OASF) —
-    schema browser</em>. <a
-    href="https://schema.oasf.outshift.com">https://schema.oasf.outshift.com</a>
-    (top-level skill categories 1–15; leaf skill IDs verified
-    2026-05-04, including 103, 601 / 60101–60103, 1001, 1003, 1101,
-    1103, 1301, 1302, 1502).</p>
+    <p>[17] AGNTCY. (2026). <em>Open Agentic Schema Framework
+    (OASF)</em>, v1.2.0. GitHub, agntcy/oasf. <a
+    href="https://github.com/agntcy/oasf/tree/v1.2.0/schema/skills">https://github.com/agntcy/oasf/tree/v1.2.0/schema/skills</a>
+    (top-level skill categories 1–18; leaf skill IDs verified 2026-12-28
+    by composing the <code>uid</code> fields along each skill's
+    path).</p>
     <p>[18] Li, J., Hui, B., Qu, G., Yang, J., Li, B., Li, B., Wang, B.,
     Qin, B., Cao, R., Geng, R., Huo, N., Zhou, X., Ma, C., Li, G.,
     Chang, K. C.-C., Huang, F., Cheng, R., &amp; Li, Y. (2023). <em>Can
@@ -5150,13 +5196,18 @@
     <a
     href="https://aclanthology.org/2024.tacl-1.9/">https://aclanthology.org/2024.tacl-1.9/</a></p>
     <p>[32] McVeety, S., &amp; Hormati, A. (Google Cloud). (2026).
-    <em>Open Knowledge Format (OKF) — Specification v0.1</em>. GitHub,
-    GoogleCloudPlatform/knowledge-catalog. <a
-    href="https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md">https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md</a></p>
+    <em>Open Knowledge Format (OKF) — Specification v0.3</em>. GitHub,
+    open-knowledge-format/open-knowledge-format. <a
+    href="https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md">https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md</a></p>
     <p>[33] McVeety, S., &amp; Hormati, A. (Google Cloud). (2026, June
     12). <em>Introducing the Open Knowledge Format</em>. Google Cloud
     Blog (Data Analytics). <a
     href="https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/">https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/</a></p>
+    <p>[34] McVeety, S., &amp; Hormati, A. (Google Cloud). (2026,
+    November 18). <em>What's new in OKF v0.3: enterprise-ready
+    knowledge, use cases, and skills</em>. Google Cloud Blog (Data
+    Analytics). <a
+    href="https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3">https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3</a></p>
     </section>
     </section>
     <section id="footnotes" class="footnotes footnotes-end-of-document"
@@ -5179,14 +5230,14 @@
     href="#fnref2" class="footnote-back"
     role="doc-backlink">↩︎</a></p></li>
     <li id="fn3"><p>Multimodality is a cross-cut, not a separate
-    dimension (see <a href="#42-knowledge-preparation-prerequisites">§4.2</a>). Every row above applies equally when the input
-    or evidence is non-text: images, tables, scanned PDFs, video, audio,
-    layout. Failure to process a modality should fail closed at the
-    corresponding K-class; for example, a K0 system unable to read an
-    image should report that, not silently fall back to text-only
-    retrieval. Recommended evaluation practice is to re-run each row
-    above against a multimodal corpus fixture instead of adding a
-    separate "Multimodal" row.<a href="#fnref3" class="footnote-back"
+    dimension (see Appendix A.4). Every row above applies equally when
+    the input or evidence is non-text: images, tables, scanned PDFs,
+    video, audio, layout. Failure to process a modality should fail
+    closed at the corresponding K-class; for example, a K0 system unable
+    to read an image should report that, not silently fall back to
+    text-only retrieval. Recommended evaluation practice is to re-run
+    each row above against a multimodal corpus fixture instead of adding
+    a separate "Multimodal" row.<a href="#fnref3" class="footnote-back"
     role="doc-backlink">↩︎</a></p></li>
     <li id="fn4"><p>"Freshness checks" at G3 means more than caching
     invalidation. For temporally-sensitive workloads (financial
@@ -5194,9 +5245,10 @@
     freshness checks must include detection of stale sources at
     retrieval time (not only at generation time), measured lag between
     source update and index update, and explicit handling of as-of
-    queries that fall outside the indexed historical range. See <a href="#42-knowledge-preparation-prerequisites">§4.2</a> on
-    temporal reasoning as a cross-cutting modifier.<a href="#fnref4"
-    class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+    queries that fall outside the indexed historical range. See Appendix
+    B.3 on temporal reasoning as a cross-cutting modifier.<a
+    href="#fnref4" class="footnote-back"
+    role="doc-backlink">↩︎</a></p></li>
     </ol>
     </section>
 
